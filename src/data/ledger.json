@@ -6,7 +6,7 @@
     { "invoiceDate": "2026-08-13", "dueDate": "2026-09-03", "total": 59.31, "fixed": 30.23, "tenantPaidDate": "2026-09-04", "file": "Watercare_Bill_5072857-03_2026_Aug_13.pdf" },
     { "invoiceDate": "2026-09-14", "dueDate": "2026-10-05", "total": 85.50, "fixed": 27.30, "tenantPaidDate": "2026-10-05", "file": "Watercare_Bill_5072857-03_2026_Sep_14.pdf" },
     { "invoiceDate": "2026-10-12", "dueDate": "2026-11-02", "total": 77.76, "fixed": 31.20, "tenantPaidDate": "2026-11-02", "file": "2026_Oct_12.pdf" },
-    { "invoiceDate": "2026-11-13", "dueDate": "2026-12-04", "total": 93.29, "fixed": 29.25, "tenantPaidDate": null, "file": "2026_Nov_13.pdf" }
+    { "invoiceDate": "2026-11-13", "dueDate": "2026-12-04", "total": 93.29, "fixed": 29.25, "tenantPaidDate": "2026-11-24", "file": "2026_Nov_13.pdf" }
   ],
   "rentPayments": [
     { "periodStart": "2026-07-20", "paidDate": "2026-07-19" },
@@ -28,10 +28,14 @@
     { "periodStart": "2026-11-09", "paidDate": "2026-11-08" },
     { "periodStart": "2026-11-16", "paidDate": "2026-11-15" },
     { "periodStart": "2026-11-23", "paidDate": "2026-11-22" },
-    { "periodStart": "2026-11-30", "paidDate": null },
+    { "periodStart": "2026-11-30", "paidDate": "2026-11-29" },
     { "periodStart": "2026-12-07", "paidDate": null },
     { "periodStart": "2026-12-14", "paidDate": null },
     { "periodStart": "2026-12-21", "paidDate": null },
-    { "periodStart": "2026-12-28", "paidDate": null }
+    { "periodStart": "2026-12-28", "paidDate": null },
+    { "periodStart": "2027-01-04", "paidDate": null },
+    { "periodStart": "2027-01-11", "paidDate": null },
+    { "periodStart": "2027-01-18", "paidDate": null },
+    { "periodStart": "2027-01-25", "paidDate": null }
   ]
 }
